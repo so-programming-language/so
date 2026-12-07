@@ -1,0 +1,22 @@
+# host object files and archives
+*.o
+*.a
+*.ao
+
+# plan9 object files (amd64)
+*.6
+
+# generated C sources (yacc/bison, mkenam)
+y.tab.c
+y.tab.h
+enam.c
+
+# linker output
+6.out
+a.out
+
+# tool executables (built in place)
+/src/cmd/6a/6a
+/src/cmd/6c/6c
+/src/cmd/6g/6g
+/src/cmd/6l/6l
