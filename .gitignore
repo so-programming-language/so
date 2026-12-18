@@ -3,7 +3,7 @@
 *.a
 *.ao
 
-# plan9 object files (amd64)
+# port object files (amd64)
 *.6
 
 # generated C sources (yacc/bison, mkenam)
@@ -20,3 +20,12 @@ a.out
 /src/cmd/6c/6c
 /src/cmd/6g/6g
 /src/cmd/6l/6l
+
+# VS Code
+.vscode/
+
+# IntelliJ IDEA / JetBrains IDEs
+.idea/
+
+# JetBrains project files
+*.iml
